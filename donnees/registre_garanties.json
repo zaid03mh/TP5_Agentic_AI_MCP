@@ -1,0 +1,37 @@
+[
+  {
+    "numero_serie": "PX200-0042",
+    "modele": "PX-200",
+    "client": "Client A",
+    "date_achat": "2025-06-15",
+    "duree_mois": 24
+  },
+  {
+    "numero_serie": "PX200-0017",
+    "modele": "PX-200",
+    "client": "Client B",
+    "date_achat": "2023-02-01",
+    "duree_mois": 24
+  },
+  {
+    "numero_serie": "PX200-0099",
+    "modele": "PX-200",
+    "client": "Client C",
+    "date_achat": "2024-12-20",
+    "duree_mois": 24
+  },
+  {
+    "numero_serie": "SC50-0007",
+    "modele": "SC-50",
+    "client": "Client D",
+    "date_achat": "2026-03-10",
+    "duree_mois": 12
+  },
+  {
+    "numero_serie": "SC50-0011",
+    "modele": "SC-50",
+    "client": "Client E",
+    "date_achat": "2024-01-05",
+    "duree_mois": 12
+  }
+]

@@ -1,0 +1,22 @@
+[project]
+name = "tp5-agentic-ai-mcp"
+version = "0.1.0"
+description = "TP5 - Agentic AI et MCP : orchestrateur LangGraph, serveur MCP FastMCP (RAG multimodal) et agent garantie"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "chromadb",
+    "ipykernel",
+    "langchain",
+    "langchain-mcp-adapters",
+    "langchain-openai",
+    "langgraph",
+    "mcp[cli]",
+    "nbconvert",
+    "numpy",
+    "open-clip-torch",
+    "pillow",
+    "pymupdf",
+    "python-dotenv",
+    "torch",
+]
